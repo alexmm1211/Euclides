@@ -49,7 +49,7 @@ def main(argv: list[str] | None = None) -> int:
             print("Error: los argumentos deben ser números enteros.", file=sys.stderr)
             return 1
     elif len(args) == 0:
-        print("=== Calculadora MCD - Rama MAIN ===")
+        print("=== Calculadora de MCD - Algoritmo de Euclides ===")
         a = leer_entero("Introduce el primer número entero: ")
         b = leer_entero("Introduce el segundo número entero: ")
     else:
