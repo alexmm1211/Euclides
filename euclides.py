@@ -49,7 +49,7 @@ def main(argv: list[str] | None = None) -> int:
             print("Error: los argumentos deben ser números enteros.", file=sys.stderr)
             return 1
     elif len(args) == 0:
-        print("=== Algoritmo de Euclides (MCD) ===")
+        print("=== Algoritmo de Euclides paso a paso (Rama B) ===")
         a = leer_entero("Introduce el primer número entero: ")
         b = leer_entero("Introduce el segundo número entero: ")
     else:
@@ -58,9 +58,9 @@ def main(argv: list[str] | None = None) -> int:
 
     resultado, pasos = mcd_con_pasos(a, b)
     if pasos:
-        print("\nPasos del algoritmo:")
-        for dividendo, divisor, cociente, resto in pasos:
-            print(f"  {dividendo} = {divisor} * {cociente} + {resto}")
+        print(f"\nPasos del algoritmo ({len(pasos)} iteraciones):")
+        for idx, (dividendo, divisor, cociente, resto) in enumerate(pasos, start=1):
+            print(f"  Paso {idx}: {dividendo} = {divisor} * {cociente} + {resto}")
     print(f"\nEl MCD({a}, {b}) es: {resultado}")
     return 0
 
