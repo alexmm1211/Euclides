@@ -1,6 +1,6 @@
 # Euclides
 
-Programa en Python que calcula el Máximo Común Divisor (MCD) de dos números enteros aplicando el algoritmo de Euclides (integrado main + rama-a).
+Programa en Python que calcula el Máximo Común Divisor (MCD) de dos números enteros aplicando el algoritmo de Euclides, mostrando el detalle numerado de cada iteración.
 
 ## Requisitos
 
